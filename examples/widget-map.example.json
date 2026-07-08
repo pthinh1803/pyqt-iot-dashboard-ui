@@ -1,0 +1,17 @@
+{
+  "mainWindow": "IoT Dashboard",
+  "controls": {
+    "lampButton": "Toggle lamp state",
+    "fanButton": "Toggle fan state",
+    "tvButton": "Toggle TV state"
+  },
+  "metrics": {
+    "temperatureDisplay": "Temperature value",
+    "humidityDisplay": "Humidity value",
+    "lightDisplay": "Light value"
+  },
+  "chart": {
+    "container": "Matplotlib canvas parent widget",
+    "series": ["temperature", "humidity", "light"]
+  }
+}

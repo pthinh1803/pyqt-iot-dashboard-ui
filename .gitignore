@@ -1,0 +1,25 @@
+# Private/local artifacts
+private-source/
+src-private/
+*.docx
+*.pdf
+*.rar
+*.zip
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+
+# Builds
+build/
+dist/
+*.exe
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
